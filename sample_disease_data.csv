@@ -1,0 +1,31 @@
+Patient_ID,Age,Gender,Blood_Pressure_mmHg,Heart_Rate_bpm,Body_Temperature_C,Oxygen_Saturation_%,Symptom_1,Symptom_2,Symptom_3,Diagnosis,Severity,Treatment_Plan
+P001,35,Male,120/80,75,37.0,98,Fever,Cough,Fatigue,Pneumonia,High,Antibiotics
+P002,42,Female,135/85,88,38.5,96,Chest Pain,Shortness of breath,Dizziness,Heart Disease,High,Medication and Cardiac Rehabilitation
+P003,28,Male,110/70,70,36.8,99,Headache,Nausea,Fatigue,Influenza,Medium,Rest and Hydration
+P004,55,Female,140/90,95,37.5,97,Joint Pain,Fatigue,Swelling,Arthritis,Medium,Physical Therapy
+P005,32,Male,118/76,72,37.2,99,Cough,Fever,Shortness of breath,Common Cold,Low,Rest and Fluids
+P006,48,Female,130/82,85,38.2,97,Fever,Cough,Chest Pain,Pneumonia,High,Antibiotics and Oxygen
+P007,60,Male,145/95,92,37.0,95,Shortness of breath,Chest Pain,Dizziness,Heart Disease,High,Medication and Lifestyle Changes
+P008,25,Female,105/65,68,36.9,100,Headache,Nausea,Dizziness,Migraine,Medium,Painkillers and Rest
+P009,40,Male,125/78,80,37.3,98,Fever,Fatigue,Headache,Influenza,Medium,Antiviral Medication
+P010,50,Female,138/88,90,38.0,96,Cough,Fever,Fatigue,Pneumonia,High,Antibiotics
+P011,35,Male,115/72,73,36.7,99,Joint Pain,Fatigue,Headache,Arthritis,Low,Anti-inflammatory Medication
+P012,55,Female,142/92,96,37.6,95,Chest Pain,Shortness of breath,Fatigue,Heart Disease,High,Cardiac Medication
+P013,30,Male,108/68,70,37.0,99,Cough,Sore Throat,Fatigue,Common Cold,Low,Cough Syrup and Rest
+P014,45,Female,128/80,82,38.1,97,Fever,Cough,Shortness of breath,Pneumonia,Medium,Antibiotics
+P015,38,Male,122/76,76,37.2,99,Headache,Dizziness,Nausea,Migraine,Low,Painkillers and Rest
+P016,52,Female,136/86,88,37.4,97,Fatigue,Shortness of breath,Chest Pain,Heart Disease,High,Lifestyle Changes and Medication
+P017,29,Male,110/70,71,36.8,99,Fever,Cough,Sore Throat,Influenza,Low,Rest and Fluids
+P018,44,Female,130/82,84,38.2,96,Cough,Fever,Chest Pain,Pneumonia,Medium,Antibiotics and Cough Syrup
+P019,58,Male,140/90,94,37.5,95,Shortness of breath,Fatigue,Dizziness,Heart Disease,High,Cardiac Medication and Exercise
+P020,33,Female,112/74,74,37.1,99,Joint Pain,Headache,Fatigue,Arthritis,Low,Anti-inflammatory Drugs
+P021,47,Male,125/78,81,37.3,98,Fever,Fatigue,Cough,Influenza,Medium,Antiviral Medication
+P022,41,Female,127/81,83,38.0,97,Cough,Fever,Shortness of breath,Pneumonia,High,Strong Antibiotics
+P023,36,Male,114/72,72,37.0,99,Headache,Nausea,Migraine Aura,Migraine,Medium,Preventive Medication
+P024,53,Female,139/89,91,37.5,96,Chest Pain,Shortness of breath,Fatigue,Heart Disease,High,Medication and Diet
+P025,31,Male,109/69,69,36.9,99,Cough,Sore Throat,Runny Nose,Common Cold,Low,Decongestant and Rest
+P026,46,Female,131/83,86,38.1,97,Fever,Cough,Chest Pain,Pneumonia,Medium,Antibiotics
+P027,57,Male,143/91,93,37.6,95,Shortness of breath,Chest Pain,Fatigue,Heart Disease,High,Lifestyle Modification
+P028,34,Female,111/71,73,37.2,99,Joint Pain,Stiffness,Fatigue,Arthritis,Low,Physical Therapy
+P029,43,Male,126/79,82,37.4,98,Fever,Cough,Headache,Influenza,Medium,Rest and Medication
+P030,49,Female,133/85,87,38.0,97,Cough,Fever,Shortness of breath,Pneumonia,High,Strong Antibiotics
